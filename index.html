@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Bhanuka &amp; Pramoda – Wedding Invitation | Ganga Addara Hotel</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="With great happiness, we invite you to join us as we celebrate our wedding and begin our new journey together. Thursday, January 28, 2027 at Ganga Addara Hotel.">
+  <meta property="og:title" content="Bhanuka &amp; Pramoda – Wedding Invitation">
+  <meta property="og:description" content="With great happiness, we invite you to join us as we celebrate our wedding and begin our new journey together. Thursday, January 28, 2027 at Ganga Addara Hotel. Kindly RSVP via Google Form.">
+  <meta property="og:type" content="website">
+
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="styles2.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Music (muted autoplay – unmutes on first interaction) -->
+  <audio id="bgAudioEl" loop muted autoplay preload="auto">
+    <source src="assets/Ordinary%20(Violin%20Version).MP3" type="audio/mpeg">
+  </audio>
+
+  <!-- Floating Particle Canvas (Stars & Confetti) -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Floating Controls (Music Toggle) -->
+  <div class="floating-controls">
+    <button id="musicToggleBtn" class="control-btn" title="Toggle Wedding Music" aria-label="Toggle Music">
+      <i class="fas fa-music"></i>
+    </button>
+  </div>
+
+  <div class="app-viewport">
+    
+    <!-- ==========================================================================
+         1. LUXURY WEDDING ENVELOPE UNBOXING EXPERIENCE
+         ========================================================================== -->
+    <div id="envelopeWrapper" class="envelope-wrapper">
+      <canvas id="seal-burst-canvas"></canvas>
+
+      <div class="envelope-hint">
+        <i class="fas fa-star"></i> TAP SEAL TO OPEN INVITATION <i class="fas fa-star"></i>
+      </div>
+
+      <!-- Royal Envelope Container -->
+      <div class="envelope-container">
+        <!-- Inside Card -->
+        <div class="envelope-card-inside">
+          <div class="card-inner-gold">
+            <div class="card-monogram">B ♥ P</div>
+            <div class="card-names">Bhanuka &amp; Pramoda</div>
+            <div class="card-tag">WEDDING INVITATION</div>
+            <div class="card-ceremony">Thursday, January 28, 2027</div>
+            <div class="card-venue">Ganga Addara Hotel</div>
+          </div>
+        </div>
+
+        <!-- Top Envelope Flap -->
+        <div class="envelope-cover-top">
+          <div class="envelope-header-text">
+            <div class="cover-motif">✨ 💍 ✨</div>
+            <div class="cover-monogram">B ♥ P</div>
+            <h3 class="cover-couple-title">Bhanuka &amp; Pramoda</h3>
+            <div class="cover-love-tag">♥ WEDDING INVITATION ♥</div>
+            <div class="cover-date-text">THURSDAY, JANUARY 28, 2027 • GANGA ADDARA HOTEL • 11:30 AM</div>
+          </div>
+        </div>
+
+        <!-- Bottom Envelope Pocket -->
+        <div class="envelope-cover-bottom">
+          <div class="cover-gold-line"></div>
+        </div>
+
+        <!-- Glowing Wax Seal Button -->
+        <div class="seal-ripple-ring"></div>
+        <button id="waxSealBtn" class="wax-seal-btn" title="Tap to Open Invitation" aria-label="Tap Seal to Open Invitation">
+          <img src="assets/wax_seal.png" alt="Gold Wax Seal" class="wax-seal-img">
+        </button>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         2. MAIN WEDDING INVITATION CONTENT
+         ========================================================================== -->
+    <main id="invitationMain" class="invitation-main">
+      
+      <!-- HERO HEADER -->
+      <header class="hero-header">
+        <div class="gold-border-frame"></div>
+        <div class="traditional-motif-icon">✨ 💍 ✨</div>
+        <div class="monogram-badge">B ♥ P</div>
+        <div class="save-the-date-tag">YOU ARE WARMLY INVITED</div>
+        <h1 class="event-title-script">Wedding</h1>
+        <h2 class="event-subtitle-script">Invitation</h2>
+
+        <h1 class="couple-names">
+          Bhanuka <span>&amp;</span> Pramoda
+        </h1>
+        <div class="love-badge">
+          With great happiness, we invite you to join us as we celebrate our wedding and begin our new journey together. 🥰
+        </div>
+      </header>
+
+      <!-- WEDDING HIGHLIGHT CARD -->
+      <section class="poruwa-feature-card">
+        <h3 class="poruwa-card-title">
+          ♥ WEDDING CELEBRATION ♥
+        </h3>
+        
+        <div class="poruwa-time-grid" style="grid-template-columns: 1fr;">
+          <div class="time-card-highlight">
+            <div class="time-card-icon"><i class="fas fa-ring"></i></div>
+            <div class="time-card-label">Wedding Ceremony</div>
+            <div class="time-card-value">11:30 AM</div>
+          </div>
+        </div>
+
+    
+      </section>
+
+      <!-- 💕 WEDDING INVITATION DESCRIPTION -->
+      <section class="section-card love-story-section">
+        <div class="section-title">💕 Our Love Story</div>
+        <div class="section-subtitle">💍 Together Forever • One Beautiful Journey</div>
+        <div class="gold-divider"></div>
+
+        <div class="love-story-body">
+
+          
+          <p class="love-story-para">
+            What began as a wonderful love story has grown into a beautiful journey filled with countless memories, dreams, challenges, laughter, and love.
+          </p>
+
+          <div class="love-story-divider">
+            <span>✨</span>
+          </div>
+
+          <p class="love-story-para">
+            Now, <strong>Bhanuka &amp; Pramoda</strong> are joyfully tying the knot and beginning a new chapter together as husband and wife.
+          </p>
+
+          <div class="love-story-divider">
+            <span>🌸</span>
+          </div>
+
+        
+
+          <div class="love-story-signature">
+            <div class="love-story-names">With love, Bhanuka & Pramoda</div>
+            <div class="love-story-tagline">Two Hearts. One Lifetime Together.</div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- EVENT DETAILS & LOCATION SECTION -->
+      <section class="section-card">
+        <div class="section-title">Wedding Details</div>
+        <div class="section-subtitle">Date, Time &amp; Location</div>
+        <div class="gold-divider"></div>
+
+        <div class="event-info-list">
+          <div class="event-info-item">
+            <div class="event-icon"><i class="fas fa-calendar-check"></i></div>
+            <div class="event-details">
+              <h4>Wedding Date</h4>
+              <p>📅 Thursday, 28th January 2027</p>
+            </div>
+          </div>
+
+          <div class="event-info-item">
+            <div class="event-icon"><i class="fas fa-clock"></i></div>
+            <div class="event-details">
+              <h4>Wedding Time</h4>
+              <p>💍 Wedding Ceremony 11:30 AM</p>
+            </div>
+          </div>
+
+          <div class="event-info-item">
+            <div class="event-icon"><i class="fas fa-hotel"></i></div>
+            <div class="event-details">
+              <h4>Venue</h4>
+              <p>🏨 Ganga Addara Hotel</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map + RSVP buttons -->
+        <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 12px;">
+          <a href="https://maps.app.goo.gl/apytDDhSfkgciUp36" target="_blank" rel="noopener" class="btn-primary" style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px;">
+            <i class="fas fa-map-marked-alt"></i> Open Google Map Location
+          </a>
+
+        </div>
+      </section>
+
+      <!-- COUNTDOWN TIMER SECTION -->
+      <section class="section-card">
+        <div class="section-title">Counting Down</div>
+        <div class="section-subtitle">To Our Wedding Day</div>
+        <div class="gold-divider"></div>
+
+        <div class="countdown-grid">
+          <div class="countdown-item">
+            <div id="days" class="countdown-num">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-item">
+            <div id="hours" class="countdown-num">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-item">
+            <div id="minutes" class="countdown-num">00</div>
+            <div class="countdown-label">Mins</div>
+          </div>
+          <div class="countdown-item">
+            <div id="seconds" class="countdown-num">00</div>
+            <div class="countdown-label">Secs</div>
+          </div>
+        </div>
+
+        <div class="countdown-date-badge">
+          <i class="fas fa-calendar-star"></i>
+          <span>Thursday, January 28, 2027</span>
+          <span class="countdown-date-dot">•</span>
+          <span>11:30 AM Start</span>
+          <span class="countdown-date-dot">•</span>
+          <span>Ganga Addara Hotel</span>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE WALL OF LOVE / GUESTBOOK SECTION -->
+      <section class="section-card">
+        <div class="section-title">Wall of Love</div>
+        <div class="section-subtitle">Leave Your Wishes &amp; Blessings</div>
+        <div class="gold-divider"></div>
+
+        <div id="wishesBoard" class="wishes-board">
+          <!-- Dynamic user wishes loaded here -->
+        </div>
+
+        <form id="wishForm" style="margin-top: 15px;">
+          <div class="form-group">
+            <input type="text" id="wishName" class="form-input" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <textarea id="wishMessage" class="form-textarea" rows="2" placeholder="Write your warm wishes for Bhanuka &amp; Pramoda's Wedding..." required></textarea>
+          </div>
+          <button type="submit" class="btn-secondary" style="width: 100%; border-color: var(--primary-gold); background: #FFF;">
+            <i class="fas fa-heart" style="color: var(--blush-rose);"></i> Post Blessing on Wall
+          </button>
+        </form>
+      </section>
+
+      <!-- RSVP CONTACT & GOOGLE FORM SECTION -->
+      <section class="section-card" id="rsvp">
+        <div class="section-title">RSVP &amp; Participation</div>
+        <div class="section-subtitle">Kindly Confirm Your Presence</div>
+        <div class="gold-divider"></div>
+
+        <!-- RSVP Notice & Green RSVP Button -->
+        <div class="rsvp-notice-box">
+          <div class="rsvp-appreciation">
+            "Your presence and blessings will make this celebration even more special to us." 🩷
+          </div>
+        </div>
+
+        <!-- Primary Google Form RSVP Link - Green Button -->
+        <div style="text-align: center; margin: 20px 0;">
+          <a href="https://forms.gle/gp4Sy8fvSaZmYNTp6" target="_blank" rel="noopener" class="btn-rsvp-green">
+            <i class="fas fa-check-circle" style="font-size: 1.3rem;"></i> YES, I AM COMING
+          </a>
+        </div>
+
+        <!-- Direct RSVP Contacts -->
+        <div class="contact-box-wrapper">
+          <h4 style="font-family: var(--font-heading); font-size: 0.85rem; color: var(--crimson-dark); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Direct Contact Numbers</h4>
+          
+          <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;">
+            <a href="tel:0717900456" class="contact-chip">
+              <i class="fas fa-phone-alt"></i> Bhanuka: 076 731 9061
+            </a>
+            <a href="tel:0706666456" class="contact-chip">
+              <i class="fas fa-phone-alt"></i> Pramoda: 070 666 6456
+            </a>
+          </div>
+        </div>
+
+        <div class="action-buttons-group" style="margin-top: 24px;">
+          <button id="addToCalendarBtn" class="btn-secondary">
+            <i class="far fa-calendar-plus"></i> Add to Google Calendar
+          </button>
+
+          <button id="downloadIcalBtn" class="btn-secondary">
+            <i class="fas fa-file-export"></i> Download Apple Calendar (.ics)
+          </button>
+          
+          <button id="shareWhatsappBtn" class="btn-secondary">
+            <i class="fab fa-whatsapp"></i> Share Invitation on WhatsApp
+          </button>
+
+          <button id="replayEnvelopeBtn" class="btn-secondary">
+            <i class="fas fa-envelope-open-text"></i> Replay Envelope Opening
+          </button>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="invitation-footer">
+        <p>Wedding Celebration • Ganga Addara Hotel • 11:30 AM</p>
+        <p style="margin-top: 6px;">With Love <span class="footer-heart">♥</span> Bhanuka &amp; Pramoda</p>
+        <p style="margin-top: 6px; font-size: 0.8rem; opacity: 0.7;">Thursday, January 28, 2027</p>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- TOAST NOTIFICATION BOX -->
+  <div id="toastMsg" class="toast-msg"></div>
+
+  <!-- JavaScript Engine -->
+  <script src="script2.js"></script>
+</body>
+</html>
